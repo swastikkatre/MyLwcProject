@@ -1,0 +1,12 @@
+<template>
+   <lightning-card title="Parent Component">
+
+    <lightning-input label="First Name" type="text" onchange={handlerChange1}></lightning-input>
+    <lightning-input label="Last Name" type="text" onchange={handlerChange2}></lightning-input>
+
+        <c-api-child-component firstname = {fname}
+                               lastname = {lname}>
+        </c-api-child-component>
+
+   </lightning-card>
+</template>

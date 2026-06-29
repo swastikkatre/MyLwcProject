@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Conditional Rendering">
+  <lightning-input label="Name" name="fname" type="text" onchange={handlerChange}></lightning-input>
+  <lightning-input label="phone" name="phone" type="text" onchange={handlerChange}></lightning-input>
+  <lightning-input label="Age" name="Age" type="number" onchange={handlerChange}></lightning-input><br><br>
+
+  <lightning-button label="Submit" variant="brand" onclick={SubmitClick}></lightning-button>
+  <lightning-button label="Cancel" variant="brand" onclick={CancleClick}></lightning-button>
+
+  <template lwc:if={isVisible}> 
+  <strong><h1> Name:{name}</h1></strong>
+  <strong><h1> phone:{phone}</h1></strong>
+  <strong><h1> Age:{Age}</h1></strong>
+
+ </template>
+
+   </lightning-card>
+</template>

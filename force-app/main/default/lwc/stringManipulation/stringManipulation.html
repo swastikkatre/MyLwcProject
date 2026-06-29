@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="String Manipulator">
+        <div class="slds-p-around_medium">
+
+            <lightning-input label="Enter text" value={text} onchange={handleInputChange}> </lightning-input>
+<div class="slds-m-top_medium">
+                <lightning-button label="Uppercase" variant="brand" onclick={toUpper}></lightning-button>
+                
+                <lightning-button label="Lowercase" variant="brand" onclick={toLower} 
+                class="slds-m-left_small"></lightning-button>
+                
+                <lightning-button label="Reverse" variant="brand" onclick={reverseText} 
+                class="slds-m-left_small"></lightning-button>
+            </div>
+
+            <p class="slds-m-top_medium"><strong>Result:</strong> {result}</p>
+        </div>
+    </lightning-card>
+</template>

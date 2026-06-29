@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Calculator Pare to child communication">
+
+         <lightning-input label="Number1" type="number" onchange={handlerChange1}></lightning-input>
+         
+         <lightning-input label="Number2" type="number" onchange={handlerChange2}></lightning-input>
+
+        
+        <c-Calculator-Child-To-Parent-Compo num1={number1} num2={number2}>
+                            </c-Calculator-Child-To-Parent-Compo>
+              
+    </lightning-card>
+</template>

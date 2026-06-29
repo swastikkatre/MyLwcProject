@@ -1,0 +1,39 @@
+<template>
+
+    <lightning-card title="Account Contact Wrapper Class">
+
+        <template if:true={records}>
+
+            <template for:each={records} for:item="item">
+
+                <div key={item.acc.Id} class="slds-box slds-m-around_small">
+
+                    <h2>Account Details</h2>
+
+                    <p><strong>Name :</strong> {item.acc.Name}</p>
+
+                    <p><strong>Phone :</strong> {item.acc.Phone}</p>
+
+                    <h3>Contacts</h3>
+
+                    <template for:each={item.conList} for:item="con">
+
+                        <div key={con.Id} class="slds-m-left_medium">
+
+                            <p>Name : {con.FirstName} {con.LastName}</p>
+
+                            <p>Email : {con.Email}</p>
+
+                        </div>
+
+                    </template>
+
+                </div>
+
+            </template>
+
+        </template>
+
+    </lightning-card>
+
+</template>

@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Two Way Data Binding">
+
+        <lightning-input type="text" label="First Name" onchange={handlerChange}> </lightning-input>
+        <lightning-input type="text" label="Last Name" onchange={handlerChange1}> </lightning-input>
+        <lightning-input type="text" label="City" onchange={handlerChange2}> </lightning-input> <br>
+
+        <strong><h1> My firstname is = {fname}</h1></strong>
+        <strong><h1> My lastname is = {lname}</h1></strong>
+        <strong><h1> My city is = {city}</h1></strong>
+       
+    </lightning-card>
+</template>

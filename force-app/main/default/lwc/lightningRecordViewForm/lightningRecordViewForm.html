@@ -1,0 +1,19 @@
+<template>
+   <lightning-card title="Lightning Record View Form">
+    <lightning-input type="text" label="Enter Record Id" onchange={HandlerChange}></lightning-input><br><br>
+        
+         <template if:true={isCheck}>
+             
+            <lightning-record-view-form object-api-name={ObjectName}
+                                    record-id={recordId}>
+         <lightning-output-field field-name={accName}></lightning-output-field>
+         <lightning-output-field field-name={accPhone}></lightning-output-field>
+         <lightning-output-field field-name={accRating}></lightning-output-field>
+         <lightning-output-field field-name={accType}></lightning-output-field>
+         <lightning-output-field field-name={accAccountNum}></lightning-output-field>
+
+       </lightning-record-view-form>
+         </template>
+ 
+   </lightning-card>
+</template>

@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Search Accounts">
+        
+        <!-- Search Input -->
+        <lightning-input 
+            type="text" 
+            label="Search by Name"
+            value={searchKey}
+            onchange={handleSearch}>
+        </lightning-input>
+
+        <!-- Display Records -->
+        <template if:true={filteredAccounts}>
+            <template for:each={filteredAccounts} for:item="acc">
+                <p key={acc.Id}>{acc.Name}</p>
+            </template>
+        </template>
+
+    </lightning-card>
+</template>

@@ -1,0 +1,64 @@
+<template>
+    
+    <lightning-card title="E-Prescription">
+        <div class="slds-p-around_medium">
+
+            <lightning-input label="Patient Name" onchange={handlePatientName}>
+
+            </lightning-input>   
+            <br/>   
+            <p>
+                patient Name : {patientName}
+            </p>
+            <br/>
+
+            <!----Medication---->
+            <lightning-combobox 
+            label="Medication"
+            value={medication}
+            options={medicationOptions}
+            onchange={handleMedication}>
+            </lightning-combobox>
+
+            <br/>
+
+            <!----Dosage---->
+            <lightning-combobox
+            label="Dosage"
+            value={dosage}
+            options={dosageOptions}
+            onchange={handleDosage}>
+        </lightning-combobox>
+            <br/>
+
+            <!---Button--->
+            <lightning-button 
+            label="Save prescription"
+            variant="brand"
+            onclick={savePrescription}>
+        </lightning-button>
+
+        <hr/>
+
+        <h3>Prescription List</h3>
+
+        <template for:each={prescriptions} for:item="prescription">
+            <div
+            key={prescription.patientName}
+            class="slds-box slds-m-top_small">
+          <p>
+            <strong>Patient:</strong>{prescription.patientName}
+        </p>
+        <p>
+            <strong>Medication:</strong>{prescription.medication}
+        </p>
+        <p>
+            <strong>Dosage:</strong>{prescription.dosage}
+        </p>
+        </div>
+        </template>
+      
+        
+          </div>
+    </lightning-card>
+</template>

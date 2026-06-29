@@ -1,0 +1,41 @@
+<template>
+    <div class="slds-einstein-header slds-card__header">
+        <form>
+            <template for:each={quizQuestions} for:item = "quiz">
+                <div key={quiz.id}>
+                  <strong> <div>{quiz.id} -> {quiz.question}</div> </strong>
+                    <div class="slds-grid">
+                    <div class="slds-col">
+                       <input type="radio" name={quiz.id} value="a" onchange={handlerChange}> 
+                        {quiz.answer.a}
+                    </div>
+                    <div class="slds-col">
+                        <input type="radio" name={quiz.id} value="b" onchange={handlerChange}> 
+                        {quiz.answer.b}
+                    </div>
+                    <div class="slds-col">
+                        <input type="radio" name={quiz.id} value="c" onchange={handlerChange}> 
+                        {quiz.answer.c}
+                    </div>
+                    </div>
+                </div>
+            </template> <br><br>
+
+            <lightning-button variant="brand"
+                              type="submit"
+                              label="Submit"
+                              onclick={submitHandler}>
+            </lightning-button>
+
+             <lightning-button variant="brand"
+                              type="reset"
+                              label="Reset"
+                              onclick={resetHandler}>
+            </lightning-button>
+        </form><br><br>
+
+        <template if:true={issubmit}>
+                <h1><strong>You have Scored {correctanswers} out of {quizQuestions.length} </strong></h1>
+        </template>
+    </div>
+</template>

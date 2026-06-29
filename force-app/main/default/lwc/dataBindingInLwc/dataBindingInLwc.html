@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Calculator">
+
+        <lightning-input type="Number" label="Number1" onchange={handlerchange1}> </lightning-input>
+        <lightning-input type="Number" label="Number2" onchange={handlerchange2}> </lightning-input>
+        
+        <br>
+         
+       
+          <lightning-button label="Sum" variant="brand" onclick={sum}> </lightning-button>
+          <lightning-button label="sub" variant="brand" onclick={sub}> </lightning-button>
+          <lightning-button label="mul" variant="brand" onclick={mul}> </lightning-button>
+          <lightning-button label="div" variant="brand" onclick={div}> </lightning-button>
+
+          <br>
+          <lightning-input type="Number" label="Result" value={result}> </lightning-input> 
+
+    </lightning-card>
+</template>

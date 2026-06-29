@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Colours Red Green Blue">
+
+        <lightning-button variant="destructive" label="Red" onclick={HandlerClickRed}></lightning-button>
+        <lightning-button variant="success" label="Green" onclick={HandlerClickGreen}></lightning-button>
+        <lightning-button variant="brand" label="Blue" onclick={HandlerClickBlue}></lightning-button>
+
+        <template if:true={isRed}>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFY04y7c-j5DLU1fbEfywqHc0JRqyvVEHG9A&s"
+            height="100" width="100">
+        </template>
+
+        <template if:true={isGreen}>
+            <img src="https://img.freepik.com/premium-photo/vibrant-discord-green-color-gradient-background-modern-creative-designs_851755-383221.jpg"
+            height="100" width="100">
+        </template>
+
+        <template if:true={isBlue}>
+            <img src="https://img.freepik.com/premium-photo/blue-square-background-perfect-backdrop-banners-posters-ad-events-various-design-works_7954-55703.jpg"
+            height="100" width="100">
+        </template>
+
+    </lightning-card>
+</template>

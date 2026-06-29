@@ -1,0 +1,27 @@
+<template>
+    <lightning-card title="Child Component">
+
+         <lightning-button variant="brand" 
+                           label="sum"
+                           onclick={sumhandler}>
+         </lightning-button>
+
+          <lightning-button variant="brand" 
+                           label="sub"
+                           onclick={subhandler}>
+         </lightning-button>
+
+          <lightning-button variant="brand" 
+                           label="mul"
+                           onclick={mulhandler}>
+         </lightning-button>
+
+          <lightning-button variant="brand" 
+                           label="div"
+                           onclick={divhandler}>
+         </lightning-button><br><br>
+
+         <strong><h1>Result is : {result}</h1></strong>
+
+    </lightning-card>
+</template>

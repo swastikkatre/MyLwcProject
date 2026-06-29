@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Pictures Of Dog Cat">
+        <lightning-button label="Dog" variant="brand" onclick={HandlerDog}></lightning-button>
+        <lightning-button label="Cat" variant="brand" onclick={HandlerCat}></lightning-button>
+
+        <template if:true={isCheck}>
+        <lightning-card>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/330px-Dog_Breeds.jpg"
+            height="100" width="100">
+        </lightning-card>
+       </template>
+
+       <template if:false={isCheck}>
+        <lightning-card>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/A-Cat.jpg/3840px-A-Cat.jpg"
+            height="200" width="100">
+        </lightning-card>
+       </template>
+    </lightning-card>
+</template>
